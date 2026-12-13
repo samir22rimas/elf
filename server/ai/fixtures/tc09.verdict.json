@@ -1,0 +1,196 @@
+{
+  "stage2_debate": {
+    "schema_version": "2.0.0",
+    "candidate_debates": [
+      {
+        "candidate_id": "gift_1",
+        "candidate_title": "Weighted Staunton Large-Grip Chess Set with High-Contrast Felt Board",
+        "assessments": {
+          "pip": {
+            "stance": "endorse",
+            "score": 9,
+            "argument": "Heavy wide-base pieces directly solve arthritis grip fatigue and matte felt eliminates glare—built to last decades with zero subscriptions."
+          },
+          "noelle": {
+            "stance": "endorse",
+            "score": 9,
+            "argument": "Dignified and deeply respectful: it doesn't look like 'medical equipment,' yet quietly lets him keep enjoying the game he loves with family."
+          },
+          "jinx": {
+            "stance": "mixed",
+            "score": 6,
+            "argument": "Smart ergonomics, sure, though a classic Staunton chess set for a chess lover won't exactly shock anyone around the tree."
+          }
+        },
+        "cross_talk": [
+          {
+            "speaker": "noelle",
+            "target": "jinx",
+            "rebuttal": "For someone losing ease in his hands and eyes, dignity and usability matter infinitely more than shock value."
+          },
+          {
+            "speaker": "jinx",
+            "target": "noelle",
+            "rebuttal": "Fair point—still, pairing it with a 'rematch at Christmas' challenge card gives it some spark."
+          }
+        ],
+        "candidate_takeaway": "Dignified, ergonomic, and built to restore effortless chess play."
+      },
+      {
+        "candidate_id": "gift_2",
+        "candidate_title": "3-Month Classic Mystery Audiobook Membership + Large-Type Listening Guide",
+        "assessments": {
+          "pip": {
+            "stance": "mixed",
+            "score": 5,
+            "argument": "Great zero-strain format, but a 3-month pass expires quickly and account setup can frustrate low-vision users."
+          },
+          "noelle": {
+            "stance": "endorse",
+            "score": 8,
+            "argument": "Curating a personalized large-print listening guide for a retired history teacher makes a digital membership feel genuinely handmade."
+          },
+          "jinx": {
+            "stance": "oppose",
+            "score": 3,
+            "argument": "Three months of an app subscription is basically a dressed-up gift card with login homework attached."
+          }
+        },
+        "cross_talk": [
+          {
+            "speaker": "noelle",
+            "target": "jinx",
+            "rebuttal": "Only if you hand over an email receipt—with a curated large-print booklist, it reads like a personal syllabus."
+          },
+          {
+            "speaker": "pip",
+            "target": "noelle",
+            "rebuttal": "Still, if he already pays for an audiobook app, you're just buying three months of billing credit."
+          }
+        ],
+        "candidate_takeaway": "Effortless listening if he doesn't already subscribe, though lower physical permanence."
+      },
+      {
+        "candidate_id": "gift_3",
+        "candidate_title": "Interactive Historical Mystery Audio-Board Game (Voice/QR Assisted)",
+        "assessments": {
+          "pip": {
+            "stance": "mixed",
+            "score": 5,
+            "argument": "Fun group value, yet it sits useless on a shelf whenever family isn't visiting."
+          },
+          "noelle": {
+            "stance": "endorse",
+            "score": 8,
+            "argument": "Lets a retired history buff lead the room as chief detective without forcing him to squint at cards."
+          },
+          "jinx": {
+            "stance": "endorse",
+            "score": 9,
+            "argument": "Turns Christmas afternoon into a live historical whodunit—unexpected, theatrical, and totally inclusive!"
+          }
+        },
+        "cross_talk": [
+          {
+            "speaker": "pip",
+            "target": "jinx",
+            "rebuttal": "If he lives alone most of the winter, a group-only game gathers dust by January."
+          },
+          {
+            "speaker": "jinx",
+            "target": "pip",
+            "rebuttal": "One unforgettable Christmas Day memory can outweigh a solo object—just don't make him rely on tiny print."
+          }
+        ],
+        "candidate_takeaway": "Electric holiday group energy, though limited solo replayability."
+      }
+    ],
+    "roundtable_verdict": {
+      "elf_picks": {
+        "pip": {
+          "candidate_id": "gift_1",
+          "one_line_pitch": "Zero subscriptions, dignified ergonomics, and decades of daily use."
+        },
+        "noelle": {
+          "candidate_id": "gift_1",
+          "one_line_pitch": "Protects his independence at the chessboard without feeling clinical."
+        },
+        "jinx": {
+          "candidate_id": "gift_3",
+          "one_line_pitch": "Transforms him into the holiday mastermind over dinner."
+        }
+      },
+      "closing_clash": [
+        {
+          "speaker": "pip",
+          "line": "Weighted Staunton pieces work whether he's playing solo puzzles or hosting guests."
+        },
+        {
+          "speaker": "jinx",
+          "line": "Only if someone plays with him—gift_3 makes Christmas Day an actual event."
+        },
+        {
+          "speaker": "noelle",
+          "line": "gift_1 is both a physical keepsake and an open invitation for every future visit."
+        }
+      ],
+      "overall_winner_id": "gift_1",
+      "runner_up_id": "gift_3",
+      "consensus_type": "majority_2_to_1",
+      "decision_guide": {
+        "summary": "The weighted high-contrast chess set wins 2-to-1 for combining dignity, accessibility, and lasting craft.",
+        "choose_practical_if": "Choose gift_1 for multi-year durability and arthritis-friendly weight.",
+        "choose_sentimental_if": "Choose gift_1 and play the inaugural game with him on Christmas afternoon.",
+        "choose_chaotic_if": "Choose gift_3 if the whole family is gathered and eager for a lively group mystery."
+      }
+    }
+  },
+  "stage3_santa_decision": {
+    "schema_version": "2.0.0",
+    "arbitration_summary": {
+      "competing_arguments_weighed": [
+        {
+          "elf": "pip",
+          "key_point": "Weighted large-grip pieces and matte contrast directly solve arthritis and glare without recurring costs.",
+          "santa_assessment": "adopted",
+          "reasoning": "Pip's focus on physical usability and non-tech reliability is decisive for severe arthritis and low vision."
+        },
+        {
+          "elf": "noelle",
+          "key_point": "A classic Staunton set preserves dignity rather than looking like a medical aid.",
+          "santa_assessment": "adopted",
+          "reasoning": "Noelle nailed the emotional core: great accessible design looks timeless, never clinical."
+        },
+        {
+          "elf": "jinx",
+          "key_point": "A cooperative historical mystery turns Christmas afternoon into a live event.",
+          "santa_assessment": "partially_adopted",
+          "reasoning": "Jinx's social energy fits a holiday gathering, but a group-only game fails on quiet winter afternoons when he's alone."
+        }
+      ],
+      "disagreements_resolved": [
+        "Addressed Jinx's concern that a chess set feels predictable: an accessible upgrade tailored to his hands and eyesight is deeply thoughtful, and challenging him to the first game brings the spark Jinx wants."
+      ],
+      "constraint_compliance_check": {
+        "budget_respected": true,
+        "accessibility_respected": true,
+        "relationship_and_age_appropriate": true,
+        "notes": "Both primary ($40-60) and backup ($35-50) fit inside USD 35-65 strict budget and respect arthritis and low-vision ergonomics."
+      }
+    },
+    "primary_recommendation": {
+      "candidate_id": "gift_1",
+      "candidate_title": "Weighted Staunton Large-Grip Chess Set with High-Contrast Felt Board",
+      "why_it_wins": "It gives him effortless, pain-free command of his favorite pastime every single day—combining sturdy ergonomic weight (Pip) with timeless tournament dignity (Noelle) inside a strict $65 budget.",
+      "meaningful_trade_off": "A full-size weighted set takes more tabletop space than a compact set and still benefits from having a willing opponent—especially if he already owns a favorite board.",
+      "mitigation_tip": "Verify the board rolls flat without stiff latches, and include a handwritten coupon promising a Christmas Day match."
+    },
+    "backup_recommendation": {
+      "candidate_id": "gift_3",
+      "candidate_title": "Interactive Historical Mystery Audio-Board Game (Voice/QR Assisted)",
+      "why_backup_is_appropriate": "It honors his history-teacher mind and love of mysteries while letting family members handle any small-print clue reading aloud.",
+      "when_to_choose_backup_instead": "Pivot to this backup if you know he already owns a large, high-contrast chess set and you're spending the holidays together as a group."
+    },
+    "christmas_verdict": "Give his hands the weight of fine wood and his eyes clear contrast—the best Christmas gift lets an old master play his favorite game on his own terms."
+  }
+}

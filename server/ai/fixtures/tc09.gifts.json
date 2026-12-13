@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.0.0",
+  "input_confidence": "high",
+  "feasibility_status": "optimal",
+  "feasibility_note": null,
+  "price_disclaimer": "Price ranges are unverified heuristic estimates; verify live pricing and availability externally.",
+  "profile_analysis": {
+    "key_themes": [
+      "Tactile, low-strain tabletop strategy",
+      "Audio-first mystery storytelling without eye strain",
+      "Winter indoor comfort"
+    ],
+    "relationship_guardrails": "Warm niece/nephew-to-uncle gift: respectful, dignified, and never patronizing about age or disability.",
+    "accessibility_and_ergonomics": "Avoid small intricate chess pieces, stiff clasps, tiny fonts, or complex multi-button touchscreens; prioritize weighted wide-grip pieces, high-contrast surfaces, and voice/single-button audio.",
+    "cultural_dietary_and_logistics_notes": "Chicago winter indoors; domestic US availability is straightforward with no food or customs constraints.",
+    "clarifying_assumptions": [
+      "Assumes he already uses a smartphone, tablet, or basic smart speaker for audio playback."
+    ],
+    "cliches_avoided": [
+      "Standard miniature travel chess sets (unusable with arthritis)",
+      "Small-print paperback mystery anthologies",
+      "Generic novelty slippers"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "gift_1",
+      "title": "Weighted Staunton Large-Grip Chess Set with High-Contrast Felt Board",
+      "category": "hobby_craft",
+      "description": "A tournament-scale Staunton chess set with wide-base, heavily weighted pieces (easy to grasp without pinching) paired with a matte, non-glare high-contrast board.",
+      "why_it_suits": "Directly adapts his favorite game for both low vision and hand arthritis—large, stable bases prevent accidental tipping, and matte contrast minimizes glare.",
+      "matched_attributes": [
+        "chess",
+        "severe arthritis",
+        "low vision",
+        "Chicago winter"
+      ],
+      "estimated_price_range": {
+        "currency": "USD",
+        "min": 40,
+        "max": 60,
+        "is_estimate": true
+      },
+      "practicality_notes": "Check that pieces are 3.75-inch king height or larger with felted weighted bases; avoid magnetic folding boards with stiff metal latches.",
+      "search_keywords": [
+        "weighted large grip Staunton chess set matte board",
+        "low vision tactile chess set"
+      ],
+      "alternatives": [
+        {
+          "title": "Large-Button Single-Dial Tabletop Digital Radio / Audio Player",
+          "pivot_type": "accessible_variant",
+          "reason": "If he prefers solo listening over two-player board setup, a high-contrast tactile dial player makes radio dramas effortless.",
+          "estimated_price_range": {
+            "currency": "USD",
+            "min": 35,
+            "max": 60,
+            "is_estimate": true
+          },
+          "search_keywords": [
+            "large button accessible tabletop radio audio player"
+          ]
+        },
+        {
+          "title": "Tactile Pegged Chess Set for Low Vision",
+          "pivot_type": "if_already_owned",
+          "reason": "Pegged holes hold pieces securely if hand tremors or nudges occur mid-game.",
+          "estimated_price_range": {
+            "currency": "USD",
+            "min": 40,
+            "max": 62,
+            "is_estimate": true
+          },
+          "search_keywords": [
+            "pegged wooden chess set visually impaired"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gift_2",
+      "title": "3-Month Classic Mystery Audiobook Membership + Large-Type Listening Guide",
+      "category": "learning_culture",
+      "description": "A finite 3-month audiobook gift subscription curated around golden-age detective fiction and historical mysteries, paired with a homemade large-print list of recommended titles.",
+      "why_it_suits": "Zero hand strain, zero eye fatigue, and speaks directly to a retired history teacher who loves classic mysteries.",
+      "matched_attributes": [
+        "audiobooks",
+        "classic mysteries",
+        "history teacher",
+        "low vision"
+      ],
+      "estimated_price_range": {
+        "currency": "USD",
+        "min": 40,
+        "max": 50,
+        "is_estimate": true
+      },
+      "practicality_notes": "Ensure the platform doesn't auto-renew onto his card after 3 months; help him redeem the code if small-screen typing is frustrating.",
+      "search_keywords": [
+        "3 month audiobook gift membership",
+        "classic detective audiobook bundle"
+      ],
+      "alternatives": [
+        {
+          "title": "Full-Cast BBC Classic Mystery Radio Drama Collection (Digital/CD)",
+          "pivot_type": "lower_budget",
+          "reason": "Dramatized audio plays feel richer than single-narrator books and cost less upfront.",
+          "estimated_price_range": {
+            "currency": "USD",
+            "min": 25,
+            "max": 40,
+            "is_estimate": true
+          },
+          "search_keywords": [
+            "full cast classic mystery radio drama collection"
+          ]
+        },
+        {
+          "title": "Ergonomic Over-Ear Wireless Headphones with Physical Volume Rocker",
+          "pivot_type": "accessible_variant",
+          "reason": "If he already has an audiobook subscription, padded over-ear headphones with large physical buttons upgrade comfort.",
+          "estimated_price_range": {
+            "currency": "USD",
+            "min": 45,
+            "max": 65,
+            "is_estimate": true
+          },
+          "search_keywords": [
+            "comfortable over ear headphones physical buttons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gift_3",
+      "title": "Interactive Historical Mystery Audio-Board Game (Voice/QR Assisted)",
+      "category": "experiential",
+      "description": "A cooperative Sherlock-style historical detective game designed to be played aloud with family over Christmas, where one person reads clues while everyone debates suspects.",
+      "why_it_suits": "Combines his love of history and mysteries into a social afternoon with family—and because clue-reading can be shared aloud, neither arthritis nor low vision slows him down.",
+      "matched_attributes": [
+        "retired history teacher",
+        "classic mysteries",
+        "family Christmas"
+      ],
+      "estimated_price_range": {
+        "currency": "USD",
+        "min": 35,
+        "max": 50,
+        "is_estimate": true
+      },
+      "practicality_notes": "Only shines when played with family or friends rather than solo; avoid versions relying on tiny map details.",
+      "search_keywords": [
+        "cooperative historical detective mystery board game",
+        "Sherlock Holmes consulting detective game"
+      ],
+      "alternatives": [
+        {
+          "title": "Pre-Loaded Murder Mystery Dinner Audio Pack for Family Night",
+          "pivot_type": "experiential_twist",
+          "reason": "Eliminates card shuffling and small tokens entirely while turning Christmas Eve into a live mystery.",
+          "estimated_price_range": {
+            "currency": "USD",
+            "min": 30,
+            "max": 45,
+            "is_estimate": true
+          },
+          "search_keywords": [
+            "audio murder mystery party game kit"
+          ]
+        },
+        {
+          "title": "Custom Engraved Walnut Chess Clock with Oversized Rocker Bar",
+          "pivot_type": "low_clutter",
+          "reason": "A large mechanical rocker bar is effortless to press with an open palm instead of fingers.",
+          "estimated_price_range": {
+            "currency": "USD",
+            "min": 40,
+            "max": 60,
+            "is_estimate": true
+          },
+          "search_keywords": [
+            "mechanical chess clock large rocker button"
+          ]
+        }
+      ]
+    }
+  ]
+}
