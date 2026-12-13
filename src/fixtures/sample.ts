@@ -58,6 +58,10 @@ export function sampleGifts({ budget }: RecipientProfile): Gift[] {
     priceMax: share(high),
     description,
     whyItFits,
+    matchedAttributes: [category],
+    practicalityNotes: 'Check recipient preferences and budget headroom before buying.',
+    searchKeywords: [title.toLowerCase()],
+    alternatives: [],
   }))
 }
 
@@ -117,5 +121,17 @@ export function sampleResult(profile: RecipientProfile): ElvesResult {
           'A mostly blank book is homework with a ribbon on it. Where is the gasp when they open it?',
       },
     ],
+    closingClash: [
+      { elf: 'pip', line: 'Pick something that gets used next month, not shelved.' },
+      { elf: 'noelle', line: 'Meaning lasts longer than novelty.' },
+      { elf: 'jinx', line: 'A gift should spark a smile the second the ribbon drops.' },
+    ],
+    consensusType: 'split_decision',
+    decisionGuide: {
+      summary: 'Each elf highlights a different priority for your recipient.',
+      choosePracticalIf: 'They value everyday tools with zero upkeep.',
+      chooseSentimentalIf: 'Personal history and shared memories matter most.',
+      chooseChaoticIf: 'You want an unforgettable surprise moment.',
+    },
   }
 }

@@ -36,16 +36,22 @@ const toList = (text: string) =>
     .map((item) => item.trim())
     .filter(Boolean)
 
+function normalizeBudget(raw: string): number | undefined {
+  const cleaned = raw.trim().replace(/[\s,$€£]/g, '')
+  if (!cleaned) return undefined
+  const parsed = Number(cleaned)
+  return Number.isFinite(parsed) ? parsed : Number.NaN
+}
+
 export function parseLetter(values: LetterValues): {
   profile?: RecipientProfile
   errors: LetterErrors
 } {
-  const amount = values.budget.replace(/\s/g, '')
   const result = profileSchema.safeParse({
     ...values,
     interests: toList(values.interests),
     hobbies: toList(values.hobbies),
-    budget: { max: amount ? Number(amount) : undefined, currency: values.currency },
+    budget: { max: normalizeBudget(values.budget), currency: values.currency },
   })
 
   const errors: LetterErrors = {}

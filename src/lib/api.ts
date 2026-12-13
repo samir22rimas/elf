@@ -6,6 +6,7 @@ export class ApiFailure extends Error {
   constructor(
     message: string,
     readonly retryable = true,
+    readonly retryAfterSeconds?: number,
   ) {
     super(message)
   }
@@ -19,7 +20,11 @@ const debateResponse = z.object({
   decision: decisionSchema,
 })
 const errorResponse = z.object({
-  error: z.object({ message: z.string(), retryable: z.boolean() }),
+  error: z.object({
+    message: z.string(),
+    retryable: z.boolean(),
+    retryAfterSeconds: z.number().int().positive().optional(),
+  }),
 })
 
 async function post<T>(
@@ -36,7 +41,11 @@ async function post<T>(
       body: JSON.stringify(body),
       signal: AbortSignal.any([signal, AbortSignal.timeout(290_000)]),
     })
-  } catch {
+  } catch (error) {
+    if (signal.aborted) throw error
+    if (error instanceof Error && error.name === 'TimeoutError') {
+      throw new ApiFailure('The workshop took too long to respond. Please try again.')
+    }
     throw new ApiFailure('We couldn’t reach the workshop. Check your connection.')
   }
 
@@ -44,8 +53,8 @@ async function post<T>(
   if (!response.ok) {
     const failure = errorResponse.safeParse(data)
     if (!failure.success) throw new ApiFailure('The workshop is unavailable right now.')
-    const { message, retryable } = failure.data.error
-    throw new ApiFailure(message, retryable)
+    const { message, retryable, retryAfterSeconds } = failure.data.error
+    throw new ApiFailure(message, retryable, retryAfterSeconds)
   }
 
   const result = schema.safeParse(data)

@@ -25,11 +25,18 @@ export function checkGifts(gifts: Gifts, budget: RecipientProfile['budget']): st
   if (new Set(all.map((gift) => gift.id)).size !== all.length) {
     problems.push('Candidate ids must be unique.')
   }
+  if (new Set(all.map((gift) => gift.title.trim().toLowerCase())).size !== all.length) {
+    problems.push('Candidate titles must be distinct.')
+  }
   if (new Set(all.map((gift) => gift.category)).size < 3) {
     problems.push('Use at least 3 categories.')
   }
-  if (prices.some((p) => p.currency !== budget.currency || p.max > budget.max)) {
-    problems.push(`Every price must be in ${budget.currency}, at most ${budget.max}.`)
+  if (
+    prices.some((p) => p.currency !== budget.currency || p.max <= 0 || p.max > budget.max)
+  ) {
+    problems.push(
+      `Every price must be in ${budget.currency}, above 0 and at most ${budget.max}.`,
+    )
   }
   return problems
 }
